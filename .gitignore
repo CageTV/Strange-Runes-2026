@@ -1,0 +1,10 @@
+plugin/build/
+plugin/legacy/build/
+plugin/legacy/build-local/vcpkg_installed/
+release/
+*.dll
+*.log
+.env
+*apikey*
+INSTALL-NOTES.md
+WORK-LOG.md
