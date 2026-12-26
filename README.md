@@ -17,7 +17,7 @@ powerofthree made the mod, its runes, meshes and textures. Nothing of those is i
 - SKSE and Address Library (VR: VR Address Library)
 
 ## INSTALL
-Install with a mod manager, after Strange Runes, and let this mod overwrite it. Pick the DLL for your game version.
+Install with a mod manager, after Strange Runes, and let this mod overwrite it. The installer offers SE 1.5.97 to AE 1.6.1130, AE 1.6.1170 and newer (including 1.7.x), and VR.
 Updating from nothing but the original: runes already stored in a save are cleared on load.
 
 ## DEBUG LOG
@@ -33,7 +33,9 @@ The plugin source is a separate download on the same page ("Strange Runes 2026 1
 - `plugin/` is the SKSE plugin source (`build.cmd`; `legacy/build.cmd` for the older runtime and VR).
 - `mod/` holds the files that sit beside the DLL.
 
-Downloads are on the Releases page. The older/VR DLL has not been tested in game.
+- `fomod/` is the installer.
+
+Downloads are on the Releases page. Tested in game on 1.7.104; older runtimes and VR have not been tested.
 
 ## LICENSE
 

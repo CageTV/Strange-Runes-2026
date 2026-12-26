@@ -1,0 +1,34 @@
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+  <moduleName>Strange Runes 2026</moduleName>
+  <requiredInstallFiles>
+    <folder source="core" destination=""/>
+    <file source="README.txt" destination="Strange Runes 2026 README.txt"/>
+    <file source="LICENSE.txt" destination="Strange Runes 2026 LICENSE.txt"/>
+    <file source="NOTICE.txt" destination="Strange Runes 2026 NOTICE.txt"/>
+  </requiredInstallFiles>
+  <installSteps order="Explicit">
+    <installStep name="Game version">
+      <optionalFileGroups order="Explicit">
+        <group name="StrangeRunesNG.dll" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="Skyrim AE 1.6.1170 and newer (including 1.7.x)">
+              <description>Steam 1.6.1170, GOG 1.6.1179 and 1.7.x. Tested in game on 1.7.104.</description>
+              <files><folder source="new" destination=""/></files>
+              <typeDescriptor><dependencyType><defaultType name="Optional"/><patterns><pattern><dependencies><gameDependency version="1.6.1170.0"/></dependencies><type name="Recommended"/></pattern></patterns></dependencyType></typeDescriptor>
+            </plugin>
+            <plugin name="Skyrim SE 1.5.97 to AE 1.6.1130">
+              <description>The older runtimes. Not tested in game.</description>
+              <files><folder source="older" destination=""/></files>
+              <typeDescriptor><dependencyType><defaultType name="Optional"/><patterns><pattern><dependencies><gameDependency version="1.6.1170.0"/></dependencies><type name="Optional"/></pattern><pattern><dependencies><gameDependency version="1.5.97.0"/></dependencies><type name="Recommended"/></pattern></patterns></dependencyType></typeDescriptor>
+            </plugin>
+            <plugin name="Skyrim VR">
+              <description>Needs VR Address Library for SKSEVR. Not tested in game.</description>
+              <files><folder source="older" destination=""/></files>
+              <typeDescriptor><dependencyType><defaultType name="Recommended"/><patterns><pattern><dependencies><gameDependency version="1.5.97.0"/></dependencies><type name="Optional"/></pattern></patterns></dependencyType></typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+  </installSteps>
+</config>

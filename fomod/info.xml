@@ -1,0 +1,6 @@
+<fomod>
+  <Name>Strange Runes 2026</Name>
+  <Version>1.0.1</Version>
+  <Author>CageTV</Author>
+  <Description>Moves the rune casting logic of Strange Runes (powerofthree) from Papyrus to an SKSE plugin. Requires the original mod.</Description>
+</fomod>
